@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/metro-map?username=poodlepal11&mode=dark&v=2026-11-11" width="100%" alt="poodlepal11's repositories as a metro map, one line per language" />
 </picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+<sub> every stop is a projects.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=poodlepal11&mode=light&v=2026-11-11" />
